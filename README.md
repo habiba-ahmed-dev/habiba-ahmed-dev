@@ -1,16 +1,21 @@
-## Hi there 👋
+# Habiba Ahmed
 
-<!--
-**habiba-ahmed-dev/habiba-ahmed-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer in Egypt, working in PHP, Laravel and MySQL with REST APIs.
 
-Here are some ideas to get you started:
+I build database-driven applications: schema design, authentication and role-based access, CRUD modules and admin dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm looking for a junior backend or Laravel role.
+
+## Projects
+
+- **LoanGuard** - Laravel and MySQL loan eligibility evaluation system. My solo BSc graduation project.
+- **Inventory Management System** - core PHP and MySQL inventory and orders dashboard.
+
+## Tools
+
+PHP, Laravel, MySQL, REST APIs, Git, GitHub, Python, JavaScript
+
+## Contact
+
+- Email: ha1330553@gmail.com
+- LinkedIn: https://www.linkedin.com/in/habiba-ahmed-87a127264
