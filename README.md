@@ -9,7 +9,8 @@ I'm looking for a junior backend or Laravel role.
 ## Projects
 
 - **LoanGuard** - Laravel and MySQL loan eligibility evaluation system. My solo BSc graduation project.
-- **Inventory Management System** - core PHP and MySQL inventory and orders dashboard.
+- **[Inventory Management System](https://github.com/habiba-ahmed-dev/inventory-management-system)** - PHP and MySQL admin panel for a store's stock: products with image upload, brands, categories and an employee login.
+- **[Healthy Snack Finder](https://github.com/habiba-ahmed-dev/healthy-snack-finder)** - small front-end shop demo in plain HTML, CSS and JavaScript.
 
 ## Tools
 
